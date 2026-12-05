@@ -8,18 +8,18 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/pixel-bonsai-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/pixel-bonsai-light.svg">
-    <img alt="Pixel art: um bonsai" src="assets/pixel-bonsai-dark.svg" width="50%">
+    <img alt="Pixel art: um bonsai" src="assets/pixel-bonsai-dark.svg" width="49%">
   </picture><picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/pixel-flask-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/pixel-flask-light.svg">
-    <img alt="Pixel art: um frasco de laboratório" src="assets/pixel-flask-dark.svg" width="50%">
+    <img alt="Pixel art: um frasco de laboratório" src="assets/pixel-flask-dark.svg" width="49%">
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=soft&height=140&color=0:002046,100:1c4a7a&section=header&text=Chan-28&fontColor=ffff00&fontSize=56&fontAlign=50&fontAlignY=50&animation=blink&stroke=ff7800&strokeWidth=2">
-    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=cylinder&height=140&color=0:b8c92b,100:1c4a7a&section=header&text=Chan-28&fontColor=002046&fontSize=56&fontAlign=50&fontAlignY=50&animation=blink&stroke=ff7800&strokeWidth=2">
+    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=soft&height=140&color=0:002046%2C100:1c4a7a&section=header&text=Chan-28&fontColor=ffff00&fontSize=56&fontAlign=50&fontAlignY=50&animation=blink&stroke=ff7800&strokeWidth=2">
+    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=cylinder&height=140&color=0:b8c92b%2C100:1c4a7a&section=header&text=Chan-28&fontColor=002046&fontSize=56&fontAlign=50&fontAlignY=50&animation=blink&stroke=ff7800&strokeWidth=2">
     <img alt="Chan-28" src="https://capsule-render.vercel.app/api?type=cylinder&height=140&color=0:002046,100:1c4a7a&section=header&text=Chan-28&fontColor=ffff00&fontSize=56&fontAlign=50&fontAlignY=50&animation=blink&stroke=ff7800&strokeWidth=2">
   </picture>
 </p>
@@ -62,8 +62,8 @@
 <h2 align="center">🛠️ Ferramentas e linguagens</h2>
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=aws,cpp,css,docker,git,grafana,html,matlab,py,qt,vercel,github,githubactions,sentry,notion,vscode,linux&theme=light&perline=10">
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=aws,cpp,css,docker,git,grafana,html,matlab,py,qt,vercel,github,githubactions,sentry,notion,vscode,linux&theme=dark&perline=10">
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=aws%2Ccpp%2Ccss%2Cdocker%2Cgit%2Cgrafana%2Chtml%2Cmatlab%2Cpy%2Cqt%2Cvercel%2Cgithub%2Cgithubactions%2Csentry%2Cnotion%2Cvscode%2Clinux&theme=light&perline=10">
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=aws%2Ccpp%2Ccss%2Cdocker%2Cgit%2Cgrafana%2Chtml%2Cmatlab%2Cpy%2Cqt%2Cvercel%2Cgithub%2Cgithubactions%2Csentry%2Cnotion%2Cvscode%2Clinux&theme=dark&perline=10">
     <img alt="Ferramentas: aws,cpp,css,docker,git,grafana,html,matlab,py,qt,vercel,github,githubactions,sentry,notion,vscode,linux" src="https://skillicons.dev/icons?i=aws,cpp,css,docker,git,grafana,html,matlab,py,qt,vercel,github,githubactions,sentry,notion,vscode,linux&theme=light&perline=10">
   </picture>
 </p>
