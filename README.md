@@ -8,11 +8,11 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/pixel-bonsai-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/pixel-bonsai-light.svg">
-    <img alt="Pixel art: um bonsai" src="assets/pixel-bonsai-dark.svg" width="49%">
+    <img alt="Pixel art: um bonsai" src="assets/pixel-bonsai-dark.svg" width="280">
   </picture><picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/pixel-flask-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/pixel-flask-light.svg">
-    <img alt="Pixel art: um frasco de laboratório" src="assets/pixel-flask-dark.svg" width="49%">
+    <img alt="Pixel art: um frasco de laboratório" src="assets/pixel-flask-dark.svg" width="280">
   </picture>
 </p>
 
