@@ -73,31 +73,31 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg">
-    <img alt="GitHub stats" src="assets/stats-dark.svg" height="190">
+    <img alt="GitHub stats" src="assets/stats-dark.svg" height="165">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/langs-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/langs-light.svg">
-    <img alt="Top languages" src="assets/langs-dark.svg" height="190">
+    <img alt="Top languages" src="assets/langs-dark.svg" height="165">
   </picture>
 </p>
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/streak-light.svg">
-    <img alt="Streak" src="assets/streak-dark.svg" height="170">
+    <img alt="Streak" src="assets/streak-dark.svg" height="160">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/waka-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/waka-light.svg">
-    <img alt="WakaTime" src="assets/waka-dark.svg" height="170">
+    <img alt="WakaTime" src="assets/waka-dark.svg" height="160">
   </picture>
 </p>
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/trophy-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/trophy-light.svg">
-    <img alt="Troféus do GitHub" src="assets/trophy-dark.svg" >
+    <img alt="Troféus do GitHub" src="assets/trophy-dark.svg" width="770">
   </picture>
 </p>
 

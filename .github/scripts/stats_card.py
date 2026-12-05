@@ -35,7 +35,7 @@ def card_urls(name, m):
                 f"&ring={c['ring']}&fire={c['icon'] if m == 'light' else 'ffff00'}&currStreakNum={c['text']}&currStreakLabel={c['title']}"
                 f"&sideNums={c['text']}&sideLabels={c['sub']}&dates={c['sub']}")
     if name == "trophy":
-        return f"https://github-trophies.vercel.app/?username={USER}&theme={'algolia' if m == 'dark' else 'flat'}&column=6&row=1"
+        return f"https://github-trophies.vercel.app/?username={USER}&theme={'algolia' if m == 'dark' else 'flat'}&column=7&row=2&rank=SECRET%2CSSS%2CSS%2CS%2CAAA%2CAA%2CA%2CB%2CC"
     raise KeyError(name)
 
 
