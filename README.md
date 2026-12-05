@@ -2,6 +2,20 @@
 <div align="center">
 
 <img src="assets/bg_image.png" alt="Olá, se você quiser saber que personagem é essa, ela é a Suika, de Dr. Stone" width="500">
+
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/pixel-bonsai-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/pixel-bonsai-light.svg">
+    <img alt="Pixel art: um bonsai" src="assets/pixel-bonsai-dark.svg" width="50%">
+  </picture><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/pixel-flask-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/pixel-flask-light.svg">
+    <img alt="Pixel art: um frasco de laboratório" src="assets/pixel-flask-dark.svg" width="50%">
+  </picture>
+</p>
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=soft&height=140&color=0:002046,100:1c4a7a&section=header&text=Chan-28&fontColor=ffff00&fontSize=56&fontAlign=50&fontAlignY=50&animation=blink&stroke=ff7800&strokeWidth=2">
@@ -86,5 +100,7 @@
     <img alt="Troféus do GitHub" src="assets/trophy-dark.svg" >
   </picture>
 </p>
+
+<!--START_SECTION:activity-->
 
 </div>
