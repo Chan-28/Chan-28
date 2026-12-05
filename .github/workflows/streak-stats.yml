@@ -8,6 +8,10 @@ on:
       - ".github/workflows/streak-stats.yml" # Run any time this file is modified
   workflow_dispatch: # Run manually from the Actions tab
 
+concurrency:
+  group: repo-writes  # all workflows that push to main take turns
+  cancel-in-progress: false
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -29,4 +33,5 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add profile/streak.svg
           git commit -m "Update streak stats" || exit 0
+          git pull --rebase
           git push

@@ -3,6 +3,10 @@ on:
   schedule:
     - cron: "*/30 * * * *"
   workflow_dispatch:
+concurrency:
+  group: repo-writes  # all workflows that push to main take turns
+  cancel-in-progress: false
+
 jobs:
   build:
     name: Update this repo's README with recent activity
