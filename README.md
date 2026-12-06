@@ -33,15 +33,16 @@
 <p align="center">
   <img alt="Visitas ao perfil" src="https://komarev.com/ghpvc/?username=Chan-28&label=Sorria!%20Voc%C3%AA%20est%C3%A1%20sendo%20filmado&color=1c4a7a&labelColor=ffff00&style=for-the-badge&abbreviated=true&base=0">
 </p>
-<h2 align="center">👋 Sobre mim</h2>
-<p align="center">
-  🌱 Atualmente aprendendo <b>LangFlow, LangChain, AWS, JavaScript, MongoDB</b><br>
-  👯 Gostaria de poder contribuir em projetos <b>open source</b><br>
-  🤝 Preciso de ajuda para <b>tasks de automação, frameworks de agentes</b><br>
-  ⚡ Fun fact: <b>Sem ideias, TODO</b><br>
-  👨‍💻 Meus projetos: <b><a href="https://chan-28.is-a.dev/">chan-28.is-a.dev</a></b>
-</p>
-<h2 align="center">🔗 Fale comigo</h2>
+<h2 align="center">Sobre mim</h2>
+<p align="center">Desenvolvedor curioso, aprendendo e experimentando um pouco todo dia.</p>
+<div align="center">
+<table>
+  <tr><td>🌳</td><td>Aprendendo <b>LangFlow</b>, <b>LangChain</b>, <b>AWS</b>, <b>JavaScript</b> e <b>MongoDB</b></td></tr>
+  <tr><td>🤖</td><td>Quero contribuir com projetos <b>open source</b> e <b>agentes</b></td></tr>
+  <tr><td>🧪</td><td>Meus projetos: <a href="https://chan-28.is-a.dev/">chan-28.is-a.dev</a></td></tr>
+</table>
+</div>
+<h2 align="center">Fale comigo</h2>
 <p align="center">
   <a href="https://github.com/Chan-28"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=github&theme=light">
@@ -59,7 +60,7 @@
     <img alt="E-mail" src="https://skillicons.dev/icons?i=gmail&theme=light" height="40">
   </picture></a>
 </p>
-<h2 align="center">🛠️ Ferramentas e linguagens</h2>
+<h2 align="center">Ferramentas e linguagens</h2>
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=aws%2Ccpp%2Ccss%2Cdocker%2Cgit%2Cgrafana%2Chtml%2Cmatlab%2Cpy%2Cqt%2Cvercel%2Cgithub%2Cgithubactions%2Csentry%2Cnotion%2Cvscode%2Clinux&theme=light&perline=10">
@@ -67,7 +68,7 @@
     <img alt="Ferramentas: aws,cpp,css,docker,git,grafana,html,matlab,py,qt,vercel,github,githubactions,sentry,notion,vscode,linux" src="https://skillicons.dev/icons?i=aws,cpp,css,docker,git,grafana,html,matlab,py,qt,vercel,github,githubactions,sentry,notion,vscode,linux&theme=light&perline=10">
   </picture>
 </p>
-<h2 align="center">📊 GitHub stats</h2>
+<h2 align="center">Estatísticas do GitHub</h2>
 <!-- Cards em vidro (mica/acrílico) gerados por .github/scripts/stats_card.py, com variante escura e clara. -->
 <p align="center">
   <picture>
