@@ -102,16 +102,16 @@
 </p>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#63655](https://github.com/is-a-dev/register/pull/63655) in [is-a-dev/register](https://github.com/is-a-dev/register)
-2. 🎉 Merged PR [#93](https://github.com/Chan-28/ELEX20/pull/93) in [Chan-28/ELEX20](https://github.com/Chan-28/ELEX20)
-3. 💪 Opened PR [#63655](https://github.com/is-a-dev/register/pull/63655) in [is-a-dev/register](https://github.com/is-a-dev/register)
-4. 💪 Opened PR [#93](https://github.com/Chan-28/ELEX20/pull/93) in [Chan-28/ELEX20](https://github.com/Chan-28/ELEX20)
-5. 🎉 Merged PR [#92](https://github.com/Chan-28/ELEX20/pull/92) in [Chan-28/ELEX20](https://github.com/Chan-28/ELEX20)
-6. 🎉 Merged PR [#91](https://github.com/Chan-28/ELEX20/pull/91) in [Chan-28/ELEX20](https://github.com/Chan-28/ELEX20)
-7. 💪 Opened PR [#92](https://github.com/Chan-28/ELEX20/pull/92) in [Chan-28/ELEX20](https://github.com/Chan-28/ELEX20)
-8. 💪 Opened PR [#91](https://github.com/Chan-28/ELEX20/pull/91) in [Chan-28/ELEX20](https://github.com/Chan-28/ELEX20)
-9. 💪 Opened PR [#90](https://github.com/Chan-28/ELEX20/pull/90) in [Chan-28/ELEX20](https://github.com/Chan-28/ELEX20)
-10. 🎉 Merged PR [#89](https://github.com/Chan-28/ELEX20/pull/89) in [Chan-28/ELEX20](https://github.com/Chan-28/ELEX20)
+1. 💪 Opened PR [#106](https://github.com/Chan-28/ELEX20/pull/106) in [Chan-28/ELEX20](https://github.com/Chan-28/ELEX20)
+2. 🎉 Merged PR [#63655](https://github.com/is-a-dev/register/pull/63655) in [is-a-dev/register](https://github.com/is-a-dev/register)
+3. 🎉 Merged PR [#93](https://github.com/Chan-28/ELEX20/pull/93) in [Chan-28/ELEX20](https://github.com/Chan-28/ELEX20)
+4. 💪 Opened PR [#63655](https://github.com/is-a-dev/register/pull/63655) in [is-a-dev/register](https://github.com/is-a-dev/register)
+5. 💪 Opened PR [#93](https://github.com/Chan-28/ELEX20/pull/93) in [Chan-28/ELEX20](https://github.com/Chan-28/ELEX20)
+6. 🎉 Merged PR [#92](https://github.com/Chan-28/ELEX20/pull/92) in [Chan-28/ELEX20](https://github.com/Chan-28/ELEX20)
+7. 🎉 Merged PR [#91](https://github.com/Chan-28/ELEX20/pull/91) in [Chan-28/ELEX20](https://github.com/Chan-28/ELEX20)
+8. 💪 Opened PR [#92](https://github.com/Chan-28/ELEX20/pull/92) in [Chan-28/ELEX20](https://github.com/Chan-28/ELEX20)
+9. 💪 Opened PR [#91](https://github.com/Chan-28/ELEX20/pull/91) in [Chan-28/ELEX20](https://github.com/Chan-28/ELEX20)
+10. 💪 Opened PR [#90](https://github.com/Chan-28/ELEX20/pull/90) in [Chan-28/ELEX20](https://github.com/Chan-28/ELEX20)
 <!--END_SECTION:activity-->
 
 </div>
