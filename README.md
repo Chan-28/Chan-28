@@ -34,7 +34,7 @@
   <img alt="Visitas ao perfil" src="https://komarev.com/ghpvc/?username=Chan-28&label=Sorria!%20Voc%C3%AA%20est%C3%A1%20sendo%20filmado&color=1c4a7a&labelColor=ffff00&style=for-the-badge&abbreviated=true&base=0">
 </p>
 <h2 align="center">Sobre mim</h2>
-<p align="center">Desenvolvedor curioso, aprendendo e experimentando um pouco todo dia.</p>
+<p align="center">Estudante de graduação do curso de Engenharia de Computação da UTFPR.</p>
 <div align="center">
 <table>
   <tr><td>🌳</td><td>Aprendendo <b>LangFlow</b>, <b>LangChain</b>, <b>AWS</b>, <b>JavaScript</b> e <b>MongoDB</b></td></tr>
@@ -44,30 +44,50 @@
 </div>
 <h2 align="center">Fale comigo</h2>
 <p align="center">
-  <a href="https://github.com/Chan-28"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=github&theme=light">
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=github&theme=dark">
-    <img alt="GitHub" src="https://skillicons.dev/icons?i=github&theme=light" height="40">
-  </picture></a>
-  <a href="https://www.linkedin.com/in/chan-hong-lik/"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=linkedin&theme=light">
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=linkedin&theme=dark">
-    <img alt="LinkedIn" src="https://skillicons.dev/icons?i=linkedin&theme=light" height="40">
-  </picture></a>
-  <a href="mailto:honglikch@gmail.com"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=gmail&theme=light">
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=gmail&theme=dark">
-    <img alt="E-mail" src="https://skillicons.dev/icons?i=gmail&theme=light" height="40">
-  </picture></a>
+  <a href="https://github.com/Chan-28"><img alt="GitHub" src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logoColor=white&logo=github"></a>
+  <a href="https://www.linkedin.com/in/chan-hong-lik/"><img alt="LinkedIn" src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logoColor=white&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyBmaWxsPSJ3aGl0ZSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgMjQgMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI%2BPHRpdGxlPkxpbmtlZEluPC90aXRsZT48cGF0aCBkPSJNMjAuNDQ3IDIwLjQ1MmgtMy41NTR2LTUuNTY5YzAtMS4zMjgtLjAyNy0zLjAzNy0xLjg1Mi0zLjAzNy0xLjg1MyAwLTIuMTM2IDEuNDQ1LTIuMTM2IDIuOTM5djUuNjY3SDkuMzUxVjloMy40MTR2MS41NjFoLjA0NmMuNDc3LS45IDEuNjM3LTEuODUgMy4zNy0xLjg1IDMuNjAxIDAgNC4yNjcgMi4zNyA0LjI2NyA1LjQ1NXY2LjI4NnpNNS4zMzcgNy40MzNjLTEuMTQ0IDAtMi4wNjMtLjkyNi0yLjA2My0yLjA2NSAwLTEuMTM4LjkyLTIuMDYzIDIuMDYzLTIuMDYzIDEuMTQgMCAyLjA2NC45MjUgMi4wNjQgMi4wNjMgMCAxLjEzOS0uOTI1IDIuMDY1LTIuMDY0IDIuMDY1em0xLjc4MiAxMy4wMTlIMy41NTVWOWgzLjU2NHYxMS40NTJ6TTIyLjIyNSAwSDEuNzcxQy43OTIgMCAwIC43NzQgMCAxLjcyOXYyMC41NDJDMCAyMy4yMjcuNzkyIDI0IDEuNzcxIDI0aDIwLjQ1MUMyMy4yIDI0IDI0IDIzLjIyNyAyNCAyMi4yNzFWMS43MjlDMjQgLjc3NCAyMy4yIDAgMjIuMjIyIDBoLjAwM3oiLz48L3N2Zz4%3D"></a>
+  <a href="mailto:honglikch@gmail.com"><img alt="E-mail" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logoColor=white&logo=gmail"></a>
 </p>
 <h2 align="center">Ferramentas e linguagens</h2>
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=aws%2Ccpp%2Ccss%2Cdocker%2Cgit%2Cgrafana%2Chtml%2Cmatlab%2Cpy%2Cqt%2Cvercel%2Cgithub%2Cgithubactions%2Csentry%2Cnotion%2Cvscode%2Clinux&theme=light&perline=10">
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=aws%2Ccpp%2Ccss%2Cdocker%2Cgit%2Cgrafana%2Chtml%2Cmatlab%2Cpy%2Cqt%2Cvercel%2Cgithub%2Cgithubactions%2Csentry%2Cnotion%2Cvscode%2Clinux&theme=dark&perline=10">
-    <img alt="Ferramentas: aws,cpp,css,docker,git,grafana,html,matlab,py,qt,vercel,github,githubactions,sentry,notion,vscode,linux" src="https://skillicons.dev/icons?i=aws,cpp,css,docker,git,grafana,html,matlab,py,qt,vercel,github,githubactions,sentry,notion,vscode,linux&theme=light&perline=10">
-  </picture>
-</p>
+<table>
+  <tr><td><b>Frontend</b></td><td><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html%2Ccss%2Cqt&theme=light">
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=html%2Ccss%2Cqt&theme=dark">
+    <img alt="Frontend: html, css, qt" src="https://skillicons.dev/icons?i=html,css,qt&theme=light">
+  </picture></td></tr>
+  <tr><td><b>Backend</b></td><td><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=aws&theme=light">
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=aws&theme=dark">
+    <img alt="Backend: aws" src="https://skillicons.dev/icons?i=aws&theme=light">
+  </picture></td></tr>
+<!--
+  <tr><td><b>Database</b></td><td><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mongodb&theme=light">
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=mongodb&theme=dark">
+    <img alt="Database: mongodb" src="https://skillicons.dev/icons?i=mongodb&theme=light">
+  </picture></td></tr>
+-->
+  <tr><td><b>DevOps</b></td><td><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker%2Cgithubactions%2Cvercel%2Csentry%2Clinux%2Cgit%2Cgithub&theme=light">
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=docker%2Cgithubactions%2Cvercel%2Csentry%2Clinux%2Cgit%2Cgithub&theme=dark">
+    <img alt="DevOps: docker, githubactions, vercel, sentry, linux, git, github" src="https://skillicons.dev/icons?i=docker,githubactions,vercel,sentry,linux,git,github&theme=light">
+  </picture></td></tr>
+  <tr><td><b>Data</b></td><td><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=matlab%2Cgrafana&theme=light">
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=matlab%2Cgrafana&theme=dark">
+    <img alt="Data: matlab, grafana" src="https://skillicons.dev/icons?i=matlab,grafana&theme=light">
+  </picture></td></tr>
+  <tr><td><b>Languages</b></td><td><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Ccpp&theme=light">
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Ccpp&theme=dark">
+    <img alt="Languages: py, cpp" src="https://skillicons.dev/icons?i=py,cpp&theme=light">
+  </picture></td></tr>
+  <tr><td><b>Outros</b></td><td><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vscode%2Cnotion&theme=light">
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=vscode%2Cnotion&theme=dark">
+    <img alt="Outros: notion" src="https://skillicons.dev/icons?i=notion&theme=light">
+  </picture></td></tr>
+</table>
 <h2 align="center">Estatísticas do GitHub</h2>
 <!-- Cards em vidro (mica/acrílico) gerados por .github/scripts/stats_card.py, com variante escura e clara. -->
 <p align="center">
@@ -102,6 +122,37 @@
   </picture>
 </p>
 
-<!--START_SECTION:activity-->
+<!-- Cards gerados por .github/scripts/dev_cards.py (workflow bonsai, diário). -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/dev-period-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/dev-period-light.svg">
+    <img alt="Commits por período do dia" src="assets/dev-period-dark.svg" width="380">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/dev-week-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/dev-week-light.svg">
+    <img alt="Commits por dia da semana" src="assets/dev-week-dark.svg" width="380">
+  </picture>
+</p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/dev-info-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/dev-info-light.svg">
+    <img alt="Resumo do GitHub" src="assets/dev-info-dark.svg" width="380">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/dev-loc-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/dev-loc-light.svg">
+    <img alt="Linhas adicionadas por semestre" src="assets/dev-loc-dark.svg" width="380">
+  </picture>
+</p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/activity-light.svg">
+    <img alt="Atividade recente" src="assets/activity-dark.svg" width="560">
+  </picture>
+</p>
 </div>

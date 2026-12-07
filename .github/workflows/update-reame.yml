@@ -16,11 +16,12 @@ jobs:
 
     steps:
       - uses: actions/checkout@v4
-      - uses: jamesgeorge007/github-activity-readme@master
+      - run: python3 .github/scripts/activity_card.py assets
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        with:
-          COMMIT_MSG: "⚡ Nova atividade no README!"
-          EMPTY_COMMIT_MSG: "Ainda esperando... (⚆_⚆)"
-          MAX_LINES: 10
-          COMMIT_NAME: GitHub Activity ReadMe
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/activity-*.svg
+          git diff --cached --quiet || (git commit -m "⚡ Nova atividade no README!" && git pull --rebase && git push)
