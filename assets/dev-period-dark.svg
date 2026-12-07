@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="224" viewBox="0 0 380 224" role="img" aria-label="Commits por período"><style>text{font:600 13px 'Segoe UI',Ubuntu,'Helvetica Neue',Sans-Serif}.h{font-size:15px;font-weight:700;fill:#ffff00}.t{fill:#ffffff}.s{fill:#d6e4f5}.v{fill:#ffff00}.x{font-size:10px}</style><defs>
+<clipPath id="gclip"><rect x="5" y="5" width="370" height="214" rx="10"/></clipPath>
+<linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#fff" stop-opacity=".24"/>
+  <stop offset=".5" stop-color="#fff" stop-opacity="0"/>
+  <stop offset="1" stop-color="#fff" stop-opacity=".06"/>
+</linearGradient>
+<linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#ffffff" stop-opacity=".55"/>
+  <stop offset=".5" stop-color="#ffffff" stop-opacity=".06"/>
+  <stop offset="1" stop-color="#ffffff" stop-opacity=".30"/>
+</linearGradient>
+<filter id="blur" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="25"/></filter>
+<filter id="glow" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="3.5"/></filter>
+<filter id="grain" x="0" y="0" width="100%" height="100%">
+  <feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="3" seed="11" result="n"/>
+  <feColorMatrix in="n" type="matrix" values="0 0 0 0 1.00  0 0 0 0 1.00  0 0 0 0 1.00  0 0 0 .20 0" result="g"/>
+  <feComposite in="g" in2="SourceGraphic" operator="in"/>
+</filter>
+</defs>
+<rect x="5" y="5" width="370" height="214" rx="10" fill="none" stroke="#b8c92b" stroke-width="4" opacity=".8" filter="url(#glow)"/>
+<rect x="5" y="5" width="370" height="214" rx="10" fill="#002046"/>
+<g clip-path="url(#gclip)">
+  <g filter="url(#blur)">
+    <ellipse cx="342" cy="11" rx="129" ry="168" fill="#ffff00" opacity=".60"/>
+    <ellipse cx="30" cy="220" rx="129" ry="168" fill="#b8c92b" opacity=".55"/>
+    <ellipse cx="182" cy="134" rx="91" ry="112" fill="#2f7fd0" opacity=".80"/>
+  </g>
+  <rect x="5" y="5" width="370" height="214" rx="10" fill="#002046" opacity=".58"/>
+  <rect x="5" y="5" width="370" height="214" rx="10" fill="#fff" filter="url(#grain)"/>
+  <rect x="5" y="5" width="370" height="214" rx="10" fill="url(#sheen)"/>
+</g>
+<rect x="6" y="6" width="368" height="212" rx="9" fill="none" stroke="url(#edge)" stroke-width="1.2"/>
+<rect x="5" y="5" width="370" height="214" rx="10" fill="none" stroke="#b8c92b" stroke-width="1.5"/><text class="h" x="34" y="40">Commits por período</text><text class="t" x="34" y="78">Manhã</text><rect x="118" y="69" width="180" height="8" rx="4" fill="#ffffff" opacity=".18"/><rect x="118" y="69" width="16.6" height="8" rx="4" fill="#ffff00"/><text class="s" x="346" y="78" text-anchor="end">4%</text><text class="t" x="34" y="112">Tarde</text><rect x="118" y="103" width="180" height="8" rx="4" fill="#ffffff" opacity=".18"/><rect x="118" y="103" width="80.3" height="8" rx="4" fill="#ffff00"/><text class="s" x="346" y="112" text-anchor="end">21%</text><text class="t" x="34" y="146">Noite</text><rect x="118" y="137" width="180" height="8" rx="4" fill="#ffffff" opacity=".18"/><rect x="118" y="137" width="180.0" height="8" rx="4" fill="#ffff00"/><text class="s" x="346" y="146" text-anchor="end">46%</text><text class="t" x="34" y="180">Madrugada</text><rect x="118" y="171" width="180" height="8" rx="4" fill="#ffffff" opacity=".18"/><rect x="118" y="171" width="113.5" height="8" rx="4" fill="#ffff00"/><text class="s" x="346" y="180" text-anchor="end">29%</text></svg>

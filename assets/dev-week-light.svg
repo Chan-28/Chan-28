@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="224" viewBox="0 0 380 224" role="img" aria-label="Commits por dia da semana"><style>text{font:600 13px 'Segoe UI',Ubuntu,'Helvetica Neue',Sans-Serif}.h{font-size:15px;font-weight:700;fill:#1c4a7a}.t{fill:#002046}.s{fill:#1c4a7a}.v{fill:#1c4a7a}.x{font-size:10px}</style><defs>
+<clipPath id="gclip"><rect x="5" y="5" width="370" height="214" rx="10"/></clipPath>
+<linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#fff" stop-opacity=".85"/>
+  <stop offset=".5" stop-color="#fff" stop-opacity="0"/>
+  <stop offset="1" stop-color="#fff" stop-opacity=".25"/>
+</linearGradient>
+<linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#ffffff" stop-opacity=".95"/>
+  <stop offset=".5" stop-color="#ffffff" stop-opacity=".06"/>
+  <stop offset="1" stop-color="#ffffff" stop-opacity=".30"/>
+</linearGradient>
+<filter id="blur" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="25"/></filter>
+<filter id="glow" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="3.5"/></filter>
+<filter id="grain" x="0" y="0" width="100%" height="100%">
+  <feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="3" seed="11" result="n"/>
+  <feColorMatrix in="n" type="matrix" values="0 0 0 0 0.11  0 0 0 0 0.29  0 0 0 0 0.48  0 0 0 .17 0" result="g"/>
+  <feComposite in="g" in2="SourceGraphic" operator="in"/>
+</filter>
+</defs>
+<rect x="5" y="5" width="370" height="214" rx="10" fill="none" stroke="#8fa012" stroke-width="4" opacity=".8" filter="url(#glow)"/>
+<rect x="5" y="5" width="370" height="214" rx="10" fill="#f2f7fd"/>
+<g clip-path="url(#gclip)">
+  <g filter="url(#blur)">
+    <ellipse cx="342" cy="11" rx="129" ry="168" fill="#ffff00" opacity=".80"/>
+    <ellipse cx="30" cy="220" rx="129" ry="168" fill="#b8c92b" opacity=".70"/>
+    <ellipse cx="182" cy="134" rx="91" ry="112" fill="#5aa5ea" opacity=".75"/>
+  </g>
+  <rect x="5" y="5" width="370" height="214" rx="10" fill="#f2f7fd" opacity=".52"/>
+  <rect x="5" y="5" width="370" height="214" rx="10" fill="#fff" filter="url(#grain)"/>
+  <rect x="5" y="5" width="370" height="214" rx="10" fill="url(#sheen)"/>
+</g>
+<rect x="6" y="6" width="368" height="212" rx="9" fill="none" stroke="url(#edge)" stroke-width="1.2"/>
+<rect x="5" y="5" width="370" height="214" rx="10" fill="none" stroke="#8fa012" stroke-width="1.5"/><text class="h" x="34" y="40">Commits por dia da semana</text><text class="t" x="34" y="78">Segunda</text><rect x="118" y="69" width="180" height="8" rx="4" fill="#002046" opacity=".18"/><rect x="118" y="69" width="123.4" height="8" rx="4" fill="#1c4a7a"/><text class="s" x="346" y="78" text-anchor="end">17%</text><text class="t" x="34" y="98">Terça</text><rect x="118" y="89" width="180" height="8" rx="4" fill="#002046" opacity=".18"/><rect x="118" y="89" width="87.4" height="8" rx="4" fill="#1c4a7a"/><text class="s" x="346" y="98" text-anchor="end">12%</text><text class="t" x="34" y="118">Quarta</text><rect x="118" y="109" width="180" height="8" rx="4" fill="#002046" opacity=".18"/><rect x="118" y="109" width="133.7" height="8" rx="4" fill="#1c4a7a"/><text class="s" x="346" y="118" text-anchor="end">18%</text><text class="t" x="34" y="138">Quinta</text><rect x="118" y="129" width="180" height="8" rx="4" fill="#002046" opacity=".18"/><rect x="118" y="129" width="61.7" height="8" rx="4" fill="#1c4a7a"/><text class="s" x="346" y="138" text-anchor="end">9%</text><text class="t" x="34" y="158">Sexta</text><rect x="118" y="149" width="180" height="8" rx="4" fill="#002046" opacity=".18"/><rect x="118" y="149" width="66.9" height="8" rx="4" fill="#1c4a7a"/><text class="s" x="346" y="158" text-anchor="end">9%</text><text class="t" x="34" y="178">Sábado</text><rect x="118" y="169" width="180" height="8" rx="4" fill="#002046" opacity=".18"/><rect x="118" y="169" width="72.0" height="8" rx="4" fill="#1c4a7a"/><text class="s" x="346" y="178" text-anchor="end">10%</text><text class="t" x="34" y="198">Domingo</text><rect x="118" y="189" width="180" height="8" rx="4" fill="#002046" opacity=".18"/><rect x="118" y="189" width="180.0" height="8" rx="4" fill="#1c4a7a"/><text class="s" x="346" y="198" text-anchor="end">25%</text></svg>

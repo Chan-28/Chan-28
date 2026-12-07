@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="224" viewBox="0 0 380 224" role="img" aria-label="Linhas adicionadas por semestre"><style>text{font:600 13px 'Segoe UI',Ubuntu,'Helvetica Neue',Sans-Serif}.h{font-size:15px;font-weight:700;fill:#ffff00}.t{fill:#ffffff}.s{fill:#d6e4f5}.v{fill:#ffff00}.x{font-size:10px}</style><defs>
+<clipPath id="gclip"><rect x="5" y="5" width="370" height="214" rx="10"/></clipPath>
+<linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#fff" stop-opacity=".24"/>
+  <stop offset=".5" stop-color="#fff" stop-opacity="0"/>
+  <stop offset="1" stop-color="#fff" stop-opacity=".06"/>
+</linearGradient>
+<linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#ffffff" stop-opacity=".55"/>
+  <stop offset=".5" stop-color="#ffffff" stop-opacity=".06"/>
+  <stop offset="1" stop-color="#ffffff" stop-opacity=".30"/>
+</linearGradient>
+<filter id="blur" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="25"/></filter>
+<filter id="glow" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="3.5"/></filter>
+<filter id="grain" x="0" y="0" width="100%" height="100%">
+  <feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="3" seed="11" result="n"/>
+  <feColorMatrix in="n" type="matrix" values="0 0 0 0 1.00  0 0 0 0 1.00  0 0 0 0 1.00  0 0 0 .20 0" result="g"/>
+  <feComposite in="g" in2="SourceGraphic" operator="in"/>
+</filter>
+</defs>
+<rect x="5" y="5" width="370" height="214" rx="10" fill="none" stroke="#b8c92b" stroke-width="4" opacity=".8" filter="url(#glow)"/>
+<rect x="5" y="5" width="370" height="214" rx="10" fill="#002046"/>
+<g clip-path="url(#gclip)">
+  <g filter="url(#blur)">
+    <ellipse cx="342" cy="11" rx="129" ry="168" fill="#ffff00" opacity=".60"/>
+    <ellipse cx="30" cy="220" rx="129" ry="168" fill="#b8c92b" opacity=".55"/>
+    <ellipse cx="182" cy="134" rx="91" ry="112" fill="#2f7fd0" opacity=".80"/>
+  </g>
+  <rect x="5" y="5" width="370" height="214" rx="10" fill="#002046" opacity=".58"/>
+  <rect x="5" y="5" width="370" height="214" rx="10" fill="#fff" filter="url(#grain)"/>
+  <rect x="5" y="5" width="370" height="214" rx="10" fill="url(#sheen)"/>
+</g>
+<rect x="6" y="6" width="368" height="212" rx="9" fill="none" stroke="url(#edge)" stroke-width="1.2"/>
+<rect x="5" y="5" width="370" height="214" rx="10" fill="none" stroke="#b8c92b" stroke-width="1.5"/><text class="h" x="34" y="40">Linhas adicionadas por semestre</text><rect x="46.5" y="162.8" width="37.4" height="1.2" rx="3" fill="#ffff00"/><text class="t x" x="65.2" y="157.8" text-anchor="middle">799</text><text class="s x" x="65.2" y="178" text-anchor="middle">S2</text><text class="s x" x="65.2" y="190" text-anchor="middle">'24</text><rect x="108.9" y="164.0" width="37.4" height="1.0" rx="3" fill="#ffff00"/><text class="t x" x="127.6" y="159.0" text-anchor="middle">0</text><text class="s x" x="127.6" y="178" text-anchor="middle">S1</text><text class="s x" x="127.6" y="190" text-anchor="middle">'25</text><rect x="171.3" y="164.0" width="37.4" height="1.0" rx="3" fill="#ffff00"/><text class="t x" x="190.0" y="159.0" text-anchor="middle">0</text><text class="s x" x="190.0" y="178" text-anchor="middle">S2</text><text class="s x" x="190.0" y="190" text-anchor="middle">'25</text><rect x="233.7" y="82.0" width="37.4" height="82.0" rx="3" fill="#ffff00"/><text class="t x" x="252.4" y="77.0" text-anchor="middle">55.6k</text><text class="s x" x="252.4" y="178" text-anchor="middle">S1</text><text class="s x" x="252.4" y="190" text-anchor="middle">'26</text><rect x="296.1" y="91.7" width="37.4" height="72.3" rx="3" fill="#ffff00"/><text class="t x" x="314.8" y="86.7" text-anchor="middle">49.0k</text><text class="s x" x="314.8" y="178" text-anchor="middle">S2</text><text class="s x" x="314.8" y="190" text-anchor="middle">'26</text></svg>
