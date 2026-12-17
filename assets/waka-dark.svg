@@ -1,8 +1,8 @@
 
       <svg
         width="495"
-        height="195"
-        viewBox="0 0 495 195"
+        height="150"
+        viewBox="0 0 495 150"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
         role="img"
@@ -94,7 +94,7 @@
         
 
         <defs>
-<clipPath id="gclip"><rect x="5" y="5" width="485.0" height="185.0" rx="10"/></clipPath>
+<clipPath id="gclip"><rect x="5" y="5" width="485.0" height="140.0" rx="10"/></clipPath>
 <linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1">
   <stop offset="0" stop-color="#fff" stop-opacity=".24"/>
   <stop offset=".5" stop-color="#fff" stop-opacity="0"/>
@@ -105,7 +105,7 @@
   <stop offset=".5" stop-color="#ffffff" stop-opacity=".06"/>
   <stop offset="1" stop-color="#ffffff" stop-opacity=".30"/>
 </linearGradient>
-<filter id="blur" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="22"/></filter>
+<filter id="blur" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="17"/></filter>
 <filter id="glow" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="3.5"/></filter>
 <filter id="grain" x="0" y="0" width="100%" height="100%">
   <feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="3" seed="11" result="n"/>
@@ -113,20 +113,20 @@
   <feComposite in="g" in2="SourceGraphic" operator="in"/>
 </filter>
 </defs>
-<rect x="5" y="5" width="485.0" height="185.0" rx="10" fill="none" stroke="#b8c92b" stroke-width="4" opacity=".8" filter="url(#glow)"/>
-<rect x="5" y="5" width="485.0" height="185.0" rx="10" fill="#002046"/>
+<rect x="5" y="5" width="485.0" height="140.0" rx="10" fill="none" stroke="#b8c92b" stroke-width="4" opacity=".8" filter="url(#glow)"/>
+<rect x="5" y="5" width="485.0" height="140.0" rx="10" fill="#002046"/>
 <g clip-path="url(#gclip)">
   <g filter="url(#blur)">
-    <ellipse cx="446" cy="10" rx="168" ry="146" fill="#ffff00" opacity=".60"/>
-    <ellipse cx="40" cy="191" rx="168" ry="146" fill="#b8c92b" opacity=".55"/>
-    <ellipse cx="238" cy="117" rx="119" ry="98" fill="#2f7fd0" opacity=".80"/>
+    <ellipse cx="446" cy="8" rx="168" ry="112" fill="#ffff00" opacity=".60"/>
+    <ellipse cx="40" cy="147" rx="168" ry="112" fill="#b8c92b" opacity=".55"/>
+    <ellipse cx="238" cy="90" rx="119" ry="75" fill="#2f7fd0" opacity=".80"/>
   </g>
-  <rect x="5" y="5" width="485.0" height="185.0" rx="10" fill="#002046" opacity=".58"/>
-  <rect x="5" y="5" width="485.0" height="185.0" rx="10" fill="#fff" filter="url(#grain)"/>
-  <rect x="5" y="5" width="485.0" height="185.0" rx="10" fill="url(#sheen)"/>
+  <rect x="5" y="5" width="485.0" height="140.0" rx="10" fill="#002046" opacity=".58"/>
+  <rect x="5" y="5" width="485.0" height="140.0" rx="10" fill="#fff" filter="url(#grain)"/>
+  <rect x="5" y="5" width="485.0" height="140.0" rx="10" fill="url(#sheen)"/>
 </g>
-<rect x="6" y="6" width="483.0" height="183.0" rx="9" fill="none" stroke="url(#edge)" stroke-width="1.2"/>
-<rect x="5" y="5" width="485.0" height="185.0" rx="10" fill="none" stroke="#b8c92b" stroke-width="1.5"/>
+<rect x="6" y="6" width="483.0" height="138.0" rx="9" fill="none" stroke="url(#edge)" stroke-width="1.2"/>
+<rect x="5" y="5" width="485.0" height="140.0" rx="10" fill="none" stroke="#b8c92b" stroke-width="1.5"/>
 
         
       <g
@@ -151,120 +151,7 @@
           
     <svg x="0" y="0" width="100%">
       <g transform="translate(0, 0)">
-    <g class="stagger" style="animation-delay: 450ms" transform="translate(25, 0)">
-      <text class="stat bold" y="12.5" data-testid="Python">Python:</text>
-      <text
-        class="stat"
-        x="350"
-        y="12.5"
-      >44.47 %</text>
-      
-    <svg width="220" x="110" y="4">
-      <rect data-testid="progress-background" class="progress-background" rx="5" ry="5" x="0" y="0" width="220" height="8"></rect>
-      <svg data-testid="lang-progress" width="44.47%">
-        <rect
-            height="8"
-            
-            rx="5" ry="5" x="0" y="0"
-            class="lang-progress"
-            style="animation-delay: 750ms;"
-        />
-      </svg>
-    </svg>
-  
-    </g>
-  </g><g transform="translate(0, 25)">
-    <g class="stagger" style="animation-delay: 600ms" transform="translate(25, 0)">
-      <text class="stat bold" y="12.5" data-testid="Markdown">Markdown:</text>
-      <text
-        class="stat"
-        x="350"
-        y="12.5"
-      >22.64 %</text>
-      
-    <svg width="220" x="110" y="4">
-      <rect data-testid="progress-background" class="progress-background" rx="5" ry="5" x="0" y="0" width="220" height="8"></rect>
-      <svg data-testid="lang-progress" width="22.64%">
-        <rect
-            height="8"
-            
-            rx="5" ry="5" x="0" y="0"
-            class="lang-progress"
-            style="animation-delay: 900ms;"
-        />
-      </svg>
-    </svg>
-  
-    </g>
-  </g><g transform="translate(0, 50)">
-    <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
-      <text class="stat bold" y="12.5" data-testid="C++">C++:</text>
-      <text
-        class="stat"
-        x="350"
-        y="12.5"
-      >17.02 %</text>
-      
-    <svg width="220" x="110" y="4">
-      <rect data-testid="progress-background" class="progress-background" rx="5" ry="5" x="0" y="0" width="220" height="8"></rect>
-      <svg data-testid="lang-progress" width="17.02%">
-        <rect
-            height="8"
-            
-            rx="5" ry="5" x="0" y="0"
-            class="lang-progress"
-            style="animation-delay: 1050ms;"
-        />
-      </svg>
-    </svg>
-  
-    </g>
-  </g><g transform="translate(0, 75)">
-    <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
-      <text class="stat bold" y="12.5" data-testid="Other">Other:</text>
-      <text
-        class="stat"
-        x="350"
-        y="12.5"
-      >8.81 %</text>
-      
-    <svg width="220" x="110" y="4">
-      <rect data-testid="progress-background" class="progress-background" rx="5" ry="5" x="0" y="0" width="220" height="8"></rect>
-      <svg data-testid="lang-progress" width="8.81%">
-        <rect
-            height="8"
-            
-            rx="5" ry="5" x="0" y="0"
-            class="lang-progress"
-            style="animation-delay: 1200ms;"
-        />
-      </svg>
-    </svg>
-  
-    </g>
-  </g><g transform="translate(0, 100)">
-    <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">
-      <text class="stat bold" y="12.5" data-testid="YAML">YAML:</text>
-      <text
-        class="stat"
-        x="350"
-        y="12.5"
-      >7.05 %</text>
-      
-    <svg width="220" x="110" y="4">
-      <rect data-testid="progress-background" class="progress-background" rx="5" ry="5" x="0" y="0" width="220" height="8"></rect>
-      <svg data-testid="lang-progress" width="7.05%">
-        <rect
-            height="8"
-            
-            rx="5" ry="5" x="0" y="0"
-            class="lang-progress"
-            style="animation-delay: 1350ms;"
-        />
-      </svg>
-    </svg>
-  
-    </g>
+    <text x="25" y="11" class="stat bold">User doesn&#39;t publicly share detailed code statistics</text>
   </g>
     </svg>
   
